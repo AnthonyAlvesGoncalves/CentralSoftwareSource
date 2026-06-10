@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="../CentralSoftware.API.Test/CentralSoftware.API.Test.csproj" />
+  <Project Path="../CentralSoftware.API/CentralSoftware.API.csproj">
+    <BuildDependency Project="../CentralSoftware.Application/CentralSoftware.Application.csproj" />
+    <BuildDependency Project="../CentralSoftware.Infraestrutura/CentralSoftware.Infraestrutura.csproj" />
+  </Project>
+  <Project Path="../CentralSoftware.Application/CentralSoftware.Application.csproj">
+    <BuildDependency Project="CentralSoftware.Domain.csproj" />
+  </Project>
+  <Project Path="../CentralSoftware.Infraestrutura/CentralSoftware.Infraestrutura.csproj" />
+  <Project Path="CentralSoftware.Domain.csproj" />
+</Solution>
