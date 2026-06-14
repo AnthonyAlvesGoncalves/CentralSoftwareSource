@@ -1,5 +1,5 @@
 ﻿using CentralSoftware.Domain.Entidades;
-using CentralSoftware.Domain.Interface;
+using CentralSoftware.Infrastructure.Contratos;
 using CentralSoftware.Infrastructure;
 using Microsoft.EntityFrameworkCore;
 

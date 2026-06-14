@@ -1,7 +1,7 @@
 ﻿using CentralSoftware.Application.DTO;
 using CentralSoftware.Application.Services;
 using CentralSoftware.Domain.Entidades;
-using CentralSoftware.Domain.Interface;
+using CentralSoftware.Infrastructure.Contratos;
 using Moq;
 
 namespace CentralSoftware.API.Test
