@@ -1,6 +1,6 @@
 using CentralSoftware.Application.Contract;
 using CentralSoftware.Application.Services;
-using CentralSoftware.Domain.Interface;
+using CentralSoftware.Infrastructure.Contratos;
 using CentralSoftware.Infrastructure;
 using CentralSoftware.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;

@@ -1,7 +1,7 @@
 ﻿using CentralSoftware.Application.Contract;
 using CentralSoftware.Application.DTO;
 using CentralSoftware.Domain.Entidades;
-using CentralSoftware.Domain.Interface;
+using CentralSoftware.Infrastructure.Contratos;
 
 namespace CentralSoftware.Application.Services
 {

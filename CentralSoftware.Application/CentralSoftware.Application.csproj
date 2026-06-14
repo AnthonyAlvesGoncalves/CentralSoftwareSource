@@ -8,6 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\CentralSoftware.Infraestrutura\CentralSoftware.Infraestrutura.csproj" />
     <ProjectReference Include="..\CentralSoftware\CentralSoftware.Domain.csproj" />
   </ItemGroup>
 

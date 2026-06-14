@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace CentralSoftware.Domain.Interface
+namespace CentralSoftware.Infrastructure.Contratos
 {
     public interface ISoftwareRepository
     {
